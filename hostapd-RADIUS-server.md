@@ -28,10 +28,10 @@
   CONFIG_PKCS12=y <br>
   CONFIG_RADIUS_SERVER=y <br>
   CONFIG_IPV6=y <br>
-  CONFIG_DRIVER_RADIUS_ACL=y <br>
+  CONFIG_DRIVER_RADIUS_ACL=y <br><br>
 **2. Recompile hostapd. <br>**
   # make <br>
-  # make install <br>
+  # make install <br><br>
 **3. Config hostapd.conf. <br>**
   # cat hostapd.conf
   interface=eth0 <br>
@@ -41,14 +41,13 @@
   server_cert=/etc/hostapd/example.pem <br>
   private_key=/etc/hostapd/example.pem <br>
   radius_server_clients=/etc/hostapd/hostapd.radius_clients <br>
-  radius_server_auth_port=1812 <br>
+  radius_server_auth_port=1812 <br><br>
 **4. Config hostapd.eap_user. <br>**
   # cat hostapd.eap_user <br>
   \*	PEAP,TTLS,TLS <br>
-  "user"      MSCHAPV2,GTC,PSK,PAX,SAKE,TTLS-PAP,TTLS-CHAP,TTLS-MSCHAP,MD5,TTLS-MSCHAPV2 "password" [2] <br>
+  "user"      MSCHAPV2,GTC,PSK,PAX,SAKE,TTLS-PAP,TTLS-CHAP,TTLS-MSCHAP,MD5,TTLS-MSCHAPV2 "password" [2] <br><br>
 **5. Config hostapd.radius_clients.<br>**
   # cat hostapd.radius_clients <br>
-  0.0.0.0/0 	password <br>
+  0.0.0.0/0 	password <br><br>
 **6. Start hostapd radius server. <br>**
   # hostapd -dd hostapd.conf
-
