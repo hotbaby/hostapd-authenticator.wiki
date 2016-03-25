@@ -20,4 +20,4 @@
   auth_server_port=1812 <br>
   auth_server_shared_secret=password <br>
 **3. Start hostapd.<br>**
-  # hostapd -dd hostapd.conf <br>
+  # hostapd -dd hostapd.conf
