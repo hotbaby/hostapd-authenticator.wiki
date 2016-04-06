@@ -33,7 +33,7 @@
   # make <br>
   # make install <br><br>
 **3. Config hostapd.conf. <br>**
-  # cat hostapd.conf
+  # cat hostapd.conf <br>
   interface=eth0 <br>
   eap_server=1 <br>
   eap_user_file=/etc/hostapd/hostapd.eap_user <br>
